@@ -1,0 +1,6 @@
+{
+  "name": "错题举一反三打印机",
+  "description": "一款全科通用的智能化错题学习工具。支持拍照/相册上传错题识别，基于知识点智能举一反三生成相似变式题，支持历史错题本管理及个性化排版PDF打印输出。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
